@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0820">
+<meta property="og:title" content="Maths Arcade">
+<meta property="og:description" content="A maths game for ages 2-16. Test version - tap to play, nothing to install.">
+<meta property="og:image" content="https://peterraat.github.io/maths-arcade/game.icon.png">
+<meta property="og:url" content="https://peterraat.github.io/maths-arcade/">
+<title>Maths Arcade</title>
+<link rel="icon" href="game.icon.png">
+<link rel="apple-touch-icon" href="game.apple-touch-icon.png">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0820; overflow: hidden; }
+  /* Phones and tablets held upright: the game fills the screen */
+  iframe { display: block; border: 0; width: 100vw; height: 100vh; height: 100dvh; }
+  /* Wide screens (PC): show it inside a phone */
+  @media (min-aspect-ratio: 3/4) {
+    body { display: flex; align-items: center; justify-content: center;
+           background: radial-gradient(circle at 50% 40%, #2a2160, #0b0820 70%); }
+    .phone { height: 92vh; aspect-ratio: 9 / 19.5; background: #111;
+             border-radius: 5.5vh; padding: 1.6vh; box-sizing: border-box;
+             box-shadow: 0 0 0 0.35vh #444, 0 3vh 8vh rgba(0,0,0,.7); position: relative; }
+    .phone::before { content: ""; position: absolute; top: 2.6vh; left: 50%;
+             width: 1.6vh; height: 1.6vh; margin-left: -0.8vh; border-radius: 50%;
+             background: #000; z-index: 2; }
+    iframe { width: 100%; height: 100%; border-radius: 4vh; background: #000; }
+  }
+  /* Feedback bar (browser test version only, never in the Play Store app) */
+  .wa { display: flex; align-items: center; justify-content: center; gap: 8px;
+        height: 44px; background: #1fa855; color: #fff; text-decoration: none;
+        font: bold 17px system-ui, sans-serif; }
+  .wa:active { background: #178a45; }
+  iframe { height: calc(100dvh - 44px) !important; }
+  @media (min-aspect-ratio: 3/4) {
+    body { flex-direction: column; gap: 2vh; }
+    .phone { height: 84vh; }
+    iframe { height: 100% !important; }
+    .wa { height: auto; padding: 1.4vh 3vh; border-radius: 99px; font-size: 2.2vh;
+          box-shadow: 0 1vh 3vh rgba(0,0,0,.5); }
+  }
+</style>
+</head>
+<body>
+<div class="phone"><iframe src="game.html" allow="autoplay; fullscreen" title="Maths Arcade"></iframe></div>
+<a class="wa" href="https://wa.me/447930318018?text=Maths Arcade feedback%0AAge group: %0AWorld: %0ALevel: %0AWhat%27s wrong: " target="_blank" rel="noopener">💬 Send feedback on WhatsApp</a>
+</body>
+</html>
