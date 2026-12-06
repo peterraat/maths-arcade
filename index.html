@@ -44,7 +44,8 @@
 </style>
 </head>
 <body>
-<div class="phone"><iframe src="game.html" allow="autoplay; fullscreen" title="Maths Arcade"></iframe></div>
+<div class="phone"><iframe id="g" src="game.html" allow="autoplay; fullscreen" title="Maths Arcade"></iframe></div>
 <a class="wa" href="https://wa.me/447930318018?text=Maths Arcade feedback%0AAge group: %0AWorld: %0ALevel: %0AWhat%27s wrong: " target="_blank" rel="noopener">💬 Send feedback on WhatsApp</a>
+<script>document.getElementById("g").src = "game.html" + location.search;</script>
 </body>
 </html>
